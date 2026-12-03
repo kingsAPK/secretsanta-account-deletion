@@ -22,13 +22,17 @@
     * { box-sizing: border-box; }
     html, body { margin: 0; min-height: 100%; }
     body {
-      background:
-        radial-gradient(circle at 12% 8%, rgba(255,255,255,.35), transparent 28%),
-        radial-gradient(circle at 88% 12%, rgba(198,146,46,.18), transparent 26%),
-        linear-gradient(180deg, #08264a 0 132px, var(--cream) 132px);
+      background: var(--cream);
       color: var(--ink);
       font-family: var(--font);
       line-height: 1.5;
+    }
+    .hero {
+      background:
+        radial-gradient(circle at 12% 8%, rgba(255,255,255,.35), transparent 28%),
+        radial-gradient(circle at 88% 12%, rgba(198,146,46,.18), transparent 26%),
+        #08264a;
+      padding: 28px 16px 24px;
     }
     .snow {
       position: fixed;
@@ -43,11 +47,11 @@
         radial-gradient(2px 2px at 18% 40%, var(--snow), transparent);
       opacity: .45;
     }
-    main {
+    .wrap, main {
       max-width: 420px;
       margin: 0 auto;
-      padding: 28px 16px 48px;
     }
+    main { padding: 18px 16px 48px; }
     h1 {
       margin: 0 0 8px;
       color: #fff;
@@ -57,7 +61,7 @@
       text-wrap: pretty;
     }
     .brand {
-      margin: 0 0 22px;
+      margin: 8px 0 0;
       color: #f3e2b8;
       font-size: .95rem;
     }
@@ -117,9 +121,13 @@
 </head>
 <body>
   <div class="snow" aria-hidden="true"></div>
+  <header class="hero">
+    <div class="wrap">
+      <h1>Delete your Secret Santa: Gift Swap account</h1>
+      <p class="brand">Secret Santa: Gift Swap by APKINGS (PRIVATE) LIMITED</p>
+    </div>
+  </header>
   <main>
-    <h1>Delete your Secret Santa: Gift Swap account</h1>
-    <p class="brand">Secret Santa: Gift Swap by APKINGS (PRIVATE) LIMITED</p>
     <div class="card">
       <form id="form" novalidate>
         <label>Email
