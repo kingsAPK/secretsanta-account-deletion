@@ -119,12 +119,12 @@
       <h2>What is kept</h2>
       <ul>
         <li>A snowglobe someone else hosts is kept, including the other people's names, wishlists, and memberships. Your membership on it is removed when deletion is allowed.</li>
-        <li>A pairing that has already been drawn is kept until the host cancels that snowglobe. Deletion is refused while you are an active participant and the snowglobe status is locked or revealed. The pairing is not removed by deleting the person. When the host cancels, the draw is deleted, and the pairing and the Elf Mail on that draw are deleted with it. The code sets no extra holding period after that.</li>
-        <li>Gift checklist rows, and the pairs in a published reveal, stay on the snowglobe. Account deletion does not remove them. They last as long as that snowglobe does. The code sets no separate time limit.</li>
-        <li>An audit note is stored when an account is deleted. It records the account id and the time, not the name. The code sets no time limit on audit notes. A draw also stores an audit note with the snowglobe id and how many people took part. Those notes are not removed with the account, and the code sets no time limit.</li>
-        <li>Rate limit counters are not removed with the account. The code sets no time limit.</li>
-        <li>Mail queued in the built-in outbox is not removed with the account. Those rows keep the address the message was sent to. The code sets no time limit.</li>
-        <li>Database backups and server logs are not described in the application code. No retention period is defined there.</li>
+        <li>A pairing that has already been drawn is kept until the host cancels that snowglobe, or until the snowglobe itself is removed. Deletion is refused while you are an active participant and the snowglobe status is locked or revealed. The pairing is not removed by deleting the person. When the host cancels, the draw is deleted, and the pairing and the Elf Mail on that draw are deleted with it.</li>
+        <li>A snowglobe, and the data on it, is deleted 12 months (365 days) after the gift day. That includes memberships, wishlists, wishlist photos, Elf Mail, pairings, gift checklist rows, and published reveal pairs, including rows that account deletion leaves behind. A snowglobe someone else hosts is kept until that same date.</li>
+        <li>An audit note is stored when an account is deleted. It records the account id and the time, not the name. A draw also stores an audit note with the snowglobe id and how many people took part. Audit notes are deleted after 12 months (365 days).</li>
+        <li>Rate limit counters are deleted after 30 days.</li>
+        <li>Mail queued in the built-in outbox is deleted after 90 days. Until then, those rows keep the address the message was sent to.</li>
+        <li>Database point-in-time recovery backups roll off within 30 days. Server request logs are kept for no more than 30 days.</li>
       </ul>
 
       <p><a href="https://apkings.com/privacy/">Privacy policy</a></p>
